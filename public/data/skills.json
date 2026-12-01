@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:04:12.993Z",
+  "generatedAt": "2026-12-01T13:04:11.671Z",
   "skills": [
     {
       "id": "tiktok",
@@ -752,6 +752,30 @@
       ],
       "note": "YouTube channel ChubbyPinkWhale: \"How rich is X?\" net-worth documentaries. Live since The Rock.",
       "videos": [
+        {
+          "file": "final-1080.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\biggest-lottery-winner",
+          "path": "C:/Users/mocha/Documents/LONGFORM/ChubbyPinkWhale/biggest-lottery-winner/final-1080.mp4",
+          "sizeMB": 1771.7,
+          "modified": "2026-12-01T12:18:37.909Z",
+          "driveId": null
+        },
+        {
+          "file": "final-360p.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\biggest-lottery-winner",
+          "path": "C:/Users/mocha/Documents/LONGFORM/ChubbyPinkWhale/biggest-lottery-winner/final-360p.mp4",
+          "sizeMB": 50,
+          "modified": "2026-12-01T12:18:37.071Z",
+          "driveId": null
+        },
+        {
+          "file": "final-1080p.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\biggest-lottery-winner",
+          "path": "C:/Users/mocha/Documents/LONGFORM/ChubbyPinkWhale/biggest-lottery-winner/final-1080p.mp4",
+          "sizeMB": 1771.7,
+          "modified": "2026-12-01T12:18:11.210Z",
+          "driveId": null
+        },
         {
           "file": "final-1080.mp4",
           "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\china-humanoid-robots",
