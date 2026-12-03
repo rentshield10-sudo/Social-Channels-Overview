@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T22:04:11.050Z",
+  "generatedAt": "2026-12-03T23:04:11.507Z",
   "skills": [
     {
       "id": "tiktok",
@@ -66,6 +66,22 @@
       ],
       "note": null,
       "videos": [
+        {
+          "file": "final_es.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\UGC\\MEI\\VIDEOS\\vid39",
+          "path": "C:/Users/mocha/Documents/UGC/MEI/VIDEOS/vid39/final_es.mp4",
+          "sizeMB": 39,
+          "modified": "2026-12-03T22:34:29.464Z",
+          "driveId": null
+        },
+        {
+          "file": "final.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\UGC\\MEI\\VIDEOS\\vid39",
+          "path": "C:/Users/mocha/Documents/UGC/MEI/VIDEOS/vid39/final.mp4",
+          "sizeMB": 42.1,
+          "modified": "2026-12-03T22:33:14.105Z",
+          "driveId": null
+        },
         {
           "file": "final_es.mp4",
           "folder": "C:\\Users\\mocha\\Documents\\UGC\\MEI\\VIDEOS\\vid38",
