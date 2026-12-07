@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:04:10.986Z",
+  "generatedAt": "2026-12-07T23:04:12.447Z",
   "skills": [
     {
       "id": "tiktok",
@@ -832,6 +832,14 @@
       ],
       "note": "YouTube channel ChubbyPinkWhale: \"How rich is X?\" net-worth documentaries. Live since The Rock.",
       "videos": [
+        {
+          "file": "final-1080p.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\bigxthaplug-texas-empire",
+          "path": "C:/Users/mocha/Documents/LONGFORM/ChubbyPinkWhale/bigxthaplug-texas-empire/final-1080p.mp4",
+          "sizeMB": 746,
+          "modified": "2026-12-07T22:44:05.114Z",
+          "driveId": null
+        },
         {
           "file": "final-1080p.mp4",
           "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\post-malone-utah-empire",
