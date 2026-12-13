@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:04:13.034Z",
+  "generatedAt": "2026-12-13T11:07:33.435Z",
   "skills": [
     {
       "id": "tiktok",
@@ -575,6 +575,14 @@
       ],
       "note": "YouTube channel ChubbyPinkWhale: \"How rich is X?\" net-worth documentaries. Live since The Rock.",
       "videos": [
+        {
+          "file": "final-1080p.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\undertaker-texas-empire",
+          "path": "C:/Users/mocha/Documents/LONGFORM/ChubbyPinkWhale/undertaker-texas-empire/final-1080p.mp4",
+          "sizeMB": 818.9,
+          "modified": "2026-12-13T10:53:58.019Z",
+          "driveId": null
+        },
         {
           "file": "final-1080p.mp4",
           "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\boosie-georgia-empire",
