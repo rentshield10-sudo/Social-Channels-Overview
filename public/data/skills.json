@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:04:15.049Z",
+  "generatedAt": "2026-12-16T01:04:20.068Z",
   "skills": [
     {
       "id": "tiktok",
@@ -575,6 +575,14 @@
       ],
       "note": "YouTube channel ChubbyPinkWhale: \"How rich is X?\" net-worth documentaries. Live since The Rock.",
       "videos": [
+        {
+          "file": "final-1080p.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\taylor-sheridan-ranch",
+          "path": "C:/Users/mocha/Documents/LONGFORM/ChubbyPinkWhale/taylor-sheridan-ranch/final-1080p.mp4",
+          "sizeMB": 657.8,
+          "modified": "2026-12-16T00:49:56.625Z",
+          "driveId": null
+        },
         {
           "file": "final-1080p.mp4",
           "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\undertaker-texas-empire",
