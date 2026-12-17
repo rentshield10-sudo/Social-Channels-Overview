@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T21:04:22.841Z",
+  "generatedAt": "2026-12-17T22:04:13.379Z",
   "skills": [
     {
       "id": "tiktok",
@@ -564,7 +564,7 @@
     {
       "id": "chubbypinkwhale",
       "installed": true,
-      "description": "Use when Moe asks for a ChubbyPinkWhale video, a \"How rich is X?\" net-worth / list documentary (\"do Kevin Hart next\"), wants to continue, fix or re-render a ChubbyPinkWhale video, or says \"review this new competitor <link>\" for ChubbyPinkWhale. Router - asks which style first.",
+      "description": "Use when Moe asks for a ChubbyPinkWhale video, a \"How rich is X?\" net-worth / list documentary (\"do Kevin Hart next\"), wants to continue, fix or re-render a ChubbyPinkWhale video, or says \"review this new competitor <link>\" for ChubbyPinkWhale. Always style cpw-style-bigxthaplug unless Moe names another.",
       "accounts": [
         {
           "id": "youtube-chubbypinkwhale",
