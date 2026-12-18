@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T18:04:15.411Z",
+  "generatedAt": "2026-12-18T20:04:12.141Z",
   "skills": [
     {
       "id": "tiktok",
@@ -591,6 +591,14 @@
       ],
       "note": "YouTube channel ChubbyPinkWhale: \"How rich is X?\" net-worth documentaries. Live since The Rock.",
       "videos": [
+        {
+          "file": "final-1080p.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\ti-atlanta-block",
+          "path": "C:/Users/mocha/Documents/LONGFORM/ChubbyPinkWhale/ti-atlanta-block/final-1080p.mp4",
+          "sizeMB": 668.4,
+          "modified": "2026-12-18T19:52:25.538Z",
+          "driveId": null
+        },
         {
           "file": "final-1080p.mp4",
           "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\taylor-sheridan-ranch",
