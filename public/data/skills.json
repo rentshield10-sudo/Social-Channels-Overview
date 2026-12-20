@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T23:04:13.137Z",
+  "generatedAt": "2026-12-20T00:04:24.580Z",
   "skills": [
     {
       "id": "tiktok",
@@ -631,6 +631,14 @@
       ],
       "note": "YouTube channel ChubbyPinkWhale: \"How rich is X?\" net-worth documentaries. Live since The Rock.",
       "videos": [
+        {
+          "file": "final-1080p.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\rick-ross-promise-land",
+          "path": "C:/Users/mocha/Documents/LONGFORM/ChubbyPinkWhale/rick-ross-promise-land/final-1080p.mp4",
+          "sizeMB": 511.2,
+          "modified": "2026-12-19T23:33:11.100Z",
+          "driveId": null
+        },
         {
           "file": "final-1080p.mp4",
           "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\ti-atlanta-block",
