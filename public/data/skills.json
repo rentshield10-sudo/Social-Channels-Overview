@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:04:12.245Z",
+  "generatedAt": "2026-12-21T09:04:11.868Z",
   "skills": [
     {
       "id": "tiktok",
@@ -631,6 +631,14 @@
       ],
       "note": "YouTube channel ChubbyPinkWhale: \"How rich is X?\" net-worth documentaries. Live since The Rock.",
       "videos": [
+        {
+          "file": "final-1080p.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\nba-youngboy-family-life",
+          "path": "C:/Users/mocha/Documents/LONGFORM/ChubbyPinkWhale/nba-youngboy-family-life/final-1080p.mp4",
+          "sizeMB": 499.2,
+          "modified": "2026-12-21T08:52:46.321Z",
+          "driveId": null
+        },
         {
           "file": "final-1080p.mp4",
           "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\rick-ross-promise-land",
