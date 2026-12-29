@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T10:04:11.028Z",
+  "generatedAt": "2026-12-29T11:04:12.069Z",
   "skills": [
     {
       "id": "tiktok",
@@ -574,16 +574,7 @@
         }
       ],
       "note": "YouTube channel ChubbyPinkWhale: \"How rich is X?\" net-worth documentaries. Live since The Rock.",
-      "videos": [
-        {
-          "file": "final-1080p.mp4",
-          "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\roman-reigns-family-empire",
-          "path": "C:/Users/mocha/Documents/LONGFORM/ChubbyPinkWhale/roman-reigns-family-empire/final-1080p.mp4",
-          "sizeMB": 521.8,
-          "modified": "2026-12-25T01:00:56.912Z",
-          "driveId": null
-        }
-      ]
+      "videos": []
     },
     {
       "id": "ronald",
