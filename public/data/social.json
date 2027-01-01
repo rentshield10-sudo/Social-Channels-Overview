@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:05:34.721Z",
+  "updatedAt": "2027-01-01T23:14:22.179Z",
   "accounts": {
     "tiktok-insanefindz": {
       "platform": "tiktok",
@@ -773,9 +773,9 @@
       ],
       "commentsNote": null,
       "totalViews": 107855,
-      "ok": true,
-      "error": null,
-      "scrapedAt": "2027-01-01T22:04:12.378Z",
+      "ok": false,
+      "error": "Navigation timeout of 90000 ms exceeded",
+      "scrapedAt": "2027-01-01T23:06:02.239Z",
       "lastSuccessAt": "2027-01-01T22:04:12.378Z"
     },
     "facebook-granny-mei": {
@@ -900,11 +900,11 @@
         "thumb": "/thumbs/facebook-granny-mei.jpg?v=1798841071838"
       },
       "comments": [],
-      "commentsNote": "no comments yet",
+      "commentsNote": "no comments while the account check fails",
       "totalViews": 117,
-      "ok": true,
-      "error": null,
-      "scrapedAt": "2027-01-01T22:04:28.063Z",
+      "ok": false,
+      "error": "Navigation timeout of 90000 ms exceeded",
+      "scrapedAt": "2027-01-01T23:08:10.246Z",
       "lastSuccessAt": "2027-01-01T22:04:28.063Z"
     },
     "facebook-yourself999wisdom": {
@@ -1053,9 +1053,9 @@
       ],
       "commentsNote": null,
       "totalViews": 125415,
-      "ok": true,
-      "error": null,
-      "scrapedAt": "2027-01-01T22:04:31.884Z",
+      "ok": false,
+      "error": "Navigation timeout of 90000 ms exceeded",
+      "scrapedAt": "2027-01-01T23:10:13.631Z",
       "lastSuccessAt": "2027-01-01T22:04:31.884Z"
     },
     "instagram-almoventures": {
@@ -1188,7 +1188,7 @@
         }
       ],
       "needsLogin": false,
-      "avatar": "/avatars/instagram-almoventures.jpg?v=1798841079460",
+      "avatar": "/avatars/instagram-almoventures.jpg?v=1798845137581",
       "latest": {
         "id": "DgYhTm8CyTU",
         "title": null,
@@ -1197,15 +1197,15 @@
         "comments": null,
         "postedAt": null,
         "url": "https://www.instagram.com/reel/DgYhTm8CyTU/",
-        "thumb": "/thumbs/instagram-almoventures.jpg?v=1798841079820"
+        "thumb": "/thumbs/instagram-almoventures.jpg?v=1798845137865"
       },
       "comments": [],
       "commentsNote": "no comments yet",
       "totalViews": 437,
       "ok": true,
       "error": null,
-      "scrapedAt": "2027-01-01T22:04:36.151Z",
-      "lastSuccessAt": "2027-01-01T22:04:36.151Z"
+      "scrapedAt": "2027-01-01T23:11:51.854Z",
+      "lastSuccessAt": "2027-01-01T23:11:51.854Z"
     },
     "youtube-granny-mei": {
       "platform": "youtube",
@@ -1218,7 +1218,7 @@
         {
           "id": "PmVmL4ATj24",
           "title": "Granny Mei's Apple Cider Vinegar and Turmeric Cup 🧠 Volume 2",
-          "views": 3,
+          "views": 5,
           "likes": null,
           "comments": null,
           "postedAt": null,
@@ -1566,24 +1566,24 @@
           "thumb": "https://i.ytimg.com/vi/AHMiVO3AGKs/hqdefault.jpg"
         }
       ],
-      "avatar": "/avatars/youtube-granny-mei.jpg?v=1798841080396",
+      "avatar": "/avatars/youtube-granny-mei.jpg?v=1798845139309",
       "latest": {
         "id": "PmVmL4ATj24",
         "title": "Granny Mei's Apple Cider Vinegar and Turmeric Cup 🧠 Volume 2",
-        "views": 3,
+        "views": 5,
         "likes": 1,
-        "comments": 0,
+        "comments": null,
         "postedAt": "2026-12-31T23:01:29.000Z",
         "url": "https://www.youtube.com/shorts/PmVmL4ATj24",
-        "thumb": "/thumbs/youtube-granny-mei.jpg?v=1798841081376"
+        "thumb": "/thumbs/youtube-granny-mei.jpg?v=1798845140464"
       },
       "comments": [],
       "commentsNote": "no comments yet",
-      "totalViews": 3181,
+      "totalViews": 3183,
       "ok": true,
       "error": null,
-      "scrapedAt": "2027-01-01T22:04:39.861Z",
-      "lastSuccessAt": "2027-01-01T22:04:39.861Z"
+      "scrapedAt": "2027-01-01T23:12:18.300Z",
+      "lastSuccessAt": "2027-01-01T23:12:18.300Z"
     },
     "youtube-mei-spanish": {
       "platform": "youtube",
@@ -1764,7 +1764,7 @@
           "thumb": "https://i.ytimg.com/vi/uKWL7wITKAg/hqdefault.jpg"
         }
       ],
-      "avatar": "/avatars/youtube-mei-spanish.jpg?v=1798841082945",
+      "avatar": "/avatars/youtube-mei-spanish.jpg?v=1798845142062",
       "latest": {
         "id": "wmJdelYiaPs",
         "title": "La taza de vinagre de manzana y cúrcuma de la abuela Mei 🧠 Volumen 2",
@@ -1773,15 +1773,15 @@
         "comments": 0,
         "postedAt": "2026-12-31T22:56:28.000Z",
         "url": "https://www.youtube.com/shorts/wmJdelYiaPs",
-        "thumb": "/thumbs/youtube-mei-spanish.jpg?v=1798841083789"
+        "thumb": "/thumbs/youtube-mei-spanish.jpg?v=1798845142705"
       },
       "comments": [],
       "commentsNote": "no comments yet",
       "totalViews": 675,
       "ok": true,
       "error": null,
-      "scrapedAt": "2027-01-01T22:04:42.429Z",
-      "lastSuccessAt": "2027-01-01T22:04:42.429Z"
+      "scrapedAt": "2027-01-01T23:12:21.625Z",
+      "lastSuccessAt": "2027-01-01T23:12:21.625Z"
     },
     "tiktok-girlsteamwin": {
       "platform": "tiktok",
@@ -1799,7 +1799,7 @@
           "comments": 0,
           "postedAt": "2026-10-06T06:23:23.000Z",
           "url": "https://www.tiktok.com/@25ontheway555/video/7693436308819135758",
-          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAkLx9Eri4wsBgqcv4LTiAnyUE9SAIsEgaB29~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=170fl6KNSyHI2PphyhEq92jZuvE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAkLx9Eri4wsBgqcv4LTiAnyUE9SAIsEgaB29~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=V4dmqbATSMmx0gVUnhtOvjOWrvM%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1810,7 +1810,7 @@
           "comments": 0,
           "postedAt": "2026-10-06T02:22:30.000Z",
           "url": "https://www.tiktok.com/@25ontheway555/video/7693374486300609805",
-          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0DVoeZacAikDj52AQLUitkGxe6ndsLIHICeIg~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=0j7ERfyVKUE6Bj28G90ibZb82e0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0DVoeZacAikDj52AQLUitkGxe6ndsLIHICeIg~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=ZZ8vFqOaVA%2FS2w7mBsNh1pPCGDo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1821,7 +1821,7 @@
           "comments": 0,
           "postedAt": "2026-10-05T22:20:13.000Z",
           "url": "https://www.tiktok.com/@25ontheway555/video/7693311995298303246",
-          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAEJ9FIgSpAFEECIfzRNxxfCCID1DB2QjBpqbE~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=j%2BBMuNTO7gR4wWWHy4zy%2FBv4ayo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oAEJ9FIgSpAFEECIfzRNxxfCCID1DB2QjBpqbE~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=My53RY4s7LbLxWDbHkrrCb6Ge%2FI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1832,7 +1832,7 @@
           "comments": 0,
           "postedAt": "2026-10-05T17:59:52.000Z",
           "url": "https://www.tiktok.com/@25ontheway555/video/7693244861058747662",
-          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/og0CwHeIFAhyVlckUQCsjmANoeIfLAIkGVG8yH~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=bvDN3sgEqlOCnAkRr0Naveo9YJY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/og0CwHeIFAhyVlckUQCsjmANoeIfLAIkGVG8yH~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=38Ykwlb%2FZGxgYBRX8qC%2Fp7ubvJk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1843,7 +1843,7 @@
           "comments": 0,
           "postedAt": "2026-10-05T05:21:30.000Z",
           "url": "https://www.tiktok.com/@25ontheway555/video/7693049464742759694",
-          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8f7GKTADBBEuygMueDJSqQ7wIMOOZRdzFsEWw~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=iv40PUUDzDK9ZAGb%2BBfkfeMYbYo%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o8f7GKTADBBEuygMueDJSqQ7wIMOOZRdzFsEWw~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=gRBvOUsKPc3oFlthOdzzPadTj7k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1854,7 +1854,7 @@
           "comments": 0,
           "postedAt": "2026-10-05T01:20:49.000Z",
           "url": "https://www.tiktok.com/@25ontheway555/video/7692987491061730574",
-          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4wzZCQYWK91fwcvgTpeWAQeichF4FfA7NgteL~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=X62PSZBWLiCC%2FMVehvhQDmnUDLU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4wzZCQYWK91fwcvgTpeWAQeichF4FfA7NgteL~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=VSQPqAK2oeX%2FuwK09PQDhKHTIt8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1865,7 +1865,7 @@
           "comments": 0,
           "postedAt": "2026-10-04T21:20:24.000Z",
           "url": "https://www.tiktok.com/@25ontheway555/video/7692925577367407886",
-          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oUogSciIEBw1cxYfswipCVHyIxF4cCAZBAWIA9~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=yBRQeFNg6GcNRK1VvPEUNqokFuY%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oUogSciIEBw1cxYfswipCVHyIxF4cCAZBAWIA9~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=V4oYP9veuRXFFz2bJvszEwHJUKk%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1876,7 +1876,7 @@
           "comments": 1,
           "postedAt": "2026-10-04T16:44:42.000Z",
           "url": "https://www.tiktok.com/@25ontheway555/video/7692854460309179662",
-          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ooXAU47gIgsiCkEB335iEmGPlBNAtSKQnaCKo~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=KZpnuvD3KN5ykF8ugN9aPuWUJwc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ooXAU47gIgsiCkEB335iEmGPlBNAtSKQnaCKo~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=Bq6WWhBA6jCb7%2Fy0%2ByThi7wHb5k%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1887,7 +1887,7 @@
           "comments": 1,
           "postedAt": "2026-10-03T17:40:54.000Z",
           "url": "https://www.tiktok.com/@25ontheway555/video/7692497851909246222",
-          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4EnaMgegAk1TuCIxHfQUousuQcjAsXgVECeo8~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=dsanVtexskdQ%2F0YtlWs8jfynkKw%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4EnaMgegAk1TuCIxHfQUousuQcjAsXgVECeo8~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=VBL1VQRw4X5LsoNodT6Fx9GT1%2FE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1898,11 +1898,11 @@
           "comments": 0,
           "postedAt": "2026-10-02T19:23:22.000Z",
           "url": "https://www.tiktok.com/@25ontheway555/video/7692153175914106125",
-          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okLBAEPaQDUnGI4sIAEviAB7vAKsa93BgBE7i~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=RbaNwoW4hnv6x5%2F8PcfwU9ygpM4%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/okLBAEPaQDUnGI4sIAEviAB7vAKsa93BgBE7i~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=lg%2FomJvIhtJlm9ZGc%2Bi9K8ScXIE%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         }
       ],
-      "avatar": "/avatars/tiktok-girlsteamwin.jpg?v=1798841097571",
+      "avatar": "/avatars/tiktok-girlsteamwin.jpg?v=1798845190436",
       "latest": {
         "id": "7693436308819135758",
         "title": "Which US city has the BEST breakfast? Comment your number 1 breakfast city and defend it #breakfast #thisorthat #foodbattle #brunch #foodtiktok ",
@@ -1911,7 +1911,7 @@
         "comments": 0,
         "postedAt": "2026-10-06T06:23:23.000Z",
         "url": "https://www.tiktok.com/@25ontheway555/video/7693436308819135758",
-        "thumb": "/thumbs/tiktok-girlsteamwin.jpg?v=1798841097649",
+        "thumb": "/thumbs/tiktok-girlsteamwin.jpg?v=1798845190491",
         "pinned": false
       },
       "comments": [],
@@ -1919,8 +1919,8 @@
       "totalViews": 3216,
       "ok": true,
       "error": null,
-      "scrapedAt": "2027-01-01T22:04:44.723Z",
-      "lastSuccessAt": "2027-01-01T22:04:44.723Z"
+      "scrapedAt": "2027-01-01T23:12:23.759Z",
+      "lastSuccessAt": "2027-01-01T23:12:23.759Z"
     },
     "tiktok-allrizexmvm": {
       "platform": "tiktok",
@@ -1938,7 +1938,7 @@
           "comments": 0,
           "postedAt": "2026-10-21T23:32:41.000Z",
           "url": "https://www.tiktok.com/@allrizexmvm/video/7699268118224375054",
-          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oseaQkIGcmeHpGBGlVpyI2sgzpLvSjAsjbCftA~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=v4wcbXOE09GbpmB0iDZsBa2HMx8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oseaQkIGcmeHpGBGlVpyI2sgzpLvSjAsjbCftA~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=r7qTufWgG7CQ%2F%2B7nCjXMehSSkuc%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1949,7 +1949,7 @@
           "comments": 5,
           "postedAt": "2026-10-18T00:43:33.000Z",
           "url": "https://www.tiktok.com/@allrizexmvm/video/7697802009658805517",
-          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oc01Q9sAcAF8BIp6wEiVaFpBJfwFbjgiBCAnUI~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=Wh0sAcVYQLZZDnQHp%2Bir6ADZYE8%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/oc01Q9sAcAF8BIp6wEiVaFpBJfwFbjgiBCAnUI~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=jNVAOSmm7PghwV%2BQ4utZ7SxddsA%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1960,7 +1960,7 @@
           "comments": 2,
           "postedAt": "2026-10-15T22:33:02.000Z",
           "url": "https://www.tiktok.com/@allrizexmvm/video/7697026236002012429",
-          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0E2WgREEDAfJIrRBqjgUneCSBFRjV0DVw2vGp~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=di%2FbdpmugXJIY4mKEvdjxGsO04o%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o0E2WgREEDAfJIrRBqjgUneCSBFRjV0DVw2vGp~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=WwZJ9zm4%2BXRkZhYZDi3zSyu%2BOBI%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1971,7 +1971,7 @@
           "comments": 2,
           "postedAt": "2026-10-13T21:18:35.000Z",
           "url": "https://www.tiktok.com/@allrizexmvm/video/7696264878431980814",
-          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocuII0eqEFAQXnCAQjtDksMsTBQufkVdpHIfCF~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=%2BjGdzSVoQIMzqFQuzoJtwwceC00%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ocuII0eqEFAQXnCAQjtDksMsTBQufkVdpHIfCF~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=axGZ3EM6nSJHysfbtfQlq%2Fvr%2Fx0%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1982,7 +1982,7 @@
           "comments": 1,
           "postedAt": "2026-10-11T19:45:19.000Z",
           "url": "https://www.tiktok.com/@allrizexmvm/video/7695498603405626637",
-          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ognRBigrE3qBFyE0IBLOUSijmyFD5DPfyqA4Nf~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=CTaLjszFqdzumLcsKwXzPvsuJ7c%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/ognRBigrE3qBFyE0IBLOUSijmyFD5DPfyqA4Nf~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=pjZfbZVfdjjUgWa9REkWAjipVMQ%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         },
         {
@@ -1993,11 +1993,11 @@
           "comments": 0,
           "postedAt": "2026-10-09T21:18:04.000Z",
           "url": "https://www.tiktok.com/@allrizexmvm/video/7694780357010263310",
-          "thumb": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4BzR9DWy3Vfm4RfJlHpStdEBEmFEEqqDIgAgH~tplv-tiktokx-origin.image?dr=9636&x-expires=1799013600&x-signature=LEXHbGTGHTE3LTL%2FQM55vwIqT0Q%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
+          "thumb": "https://p19-common-sign.tiktokcdn-us.com/tos-useast5-p-0068-tx/o4BzR9DWy3Vfm4RfJlHpStdEBEmFEEqqDIgAgH~tplv-tiktokx-origin.image?dr=9636&x-expires=1799017200&x-signature=x8HUdCpIeZ%2Bl7GdYGyZEs6fAuBU%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8",
           "pinned": false
         }
       ],
-      "avatar": "/avatars/tiktok-allrizexmvm.jpg?v=1798841110033",
+      "avatar": "/avatars/tiktok-allrizexmvm.jpg?v=1798845226319",
       "latest": {
         "id": "7699268118224375054",
         "title": "Girls we are losing... so the squad brought the heat Team Girls or Team Boys? Vote below #teamgirls #teamboys #girlsvsboys #dance #fyp",
@@ -2006,7 +2006,7 @@
         "comments": 0,
         "postedAt": "2026-10-21T23:32:41.000Z",
         "url": "https://www.tiktok.com/@allrizexmvm/video/7699268118224375054",
-        "thumb": "/thumbs/tiktok-allrizexmvm.jpg?v=1798841110123",
+        "thumb": "/thumbs/tiktok-allrizexmvm.jpg?v=1798845226774",
         "pinned": false
       },
       "comments": [
@@ -2036,8 +2036,8 @@
       "totalViews": 2707,
       "ok": true,
       "error": null,
-      "scrapedAt": "2027-01-01T22:04:57.706Z",
-      "lastSuccessAt": "2027-01-01T22:04:57.706Z"
+      "scrapedAt": "2027-01-01T23:13:10.745Z",
+      "lastSuccessAt": "2027-01-01T23:13:10.745Z"
     },
     "threads-almoventures": {
       "platform": "threads",
@@ -2055,7 +2055,7 @@
           "comments": null,
           "postedAt": null,
           "url": "https://www.threads.com/@almoventures/post/DhoXGD5jvvU",
-          "thumb": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/958218830_2591244128030474_3541903040884597893_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA2NDYwMDIzNTI3NTM4NTgxMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=bvzKAo66BAAQ7kNvwFUire-&_nc_oc=AdqO50TEamSiEuhUgyK1GyXjlgFSoQ8wfy1phZHGEuP44ye2E1mvJcfR_W6khYBv4DJaib2VJK2zWPrFwDYaxBrH&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=NwriygOFcj9FYJSbesI_SQ&_nc_ss=79389&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQZdiOOhHdbD7LGNPO9mBoOMq7SEIlndB0ngUkcUFjLgXg&oe=6B3DFB0B"
+          "thumb": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/958218830_2591244128030474_3541903040884597893_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=NDA2NDYwMDIzNTI3NTM4NTgxMg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=bvzKAo66BAAQ7kNvwFUire-&_nc_oc=AdqO50TEamSiEuhUgyK1GyXjlgFSoQ8wfy1phZHGEuP44ye2E1mvJcfR_W6khYBv4DJaib2VJK2zWPrFwDYaxBrH&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=uRaLBL0yjsDZHlDQ10BZvQ&_nc_ss=79389&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQZnjhf6KMtHO-mab-UeuvzJUaXPct_jM4r1FWMj3kMGhQ&oe=6B3DFB0B"
         },
         {
           "id": "Dhlxh2qjk9p",
@@ -2065,7 +2065,7 @@
           "comments": null,
           "postedAt": null,
           "url": "https://www.threads.com/@almoventures/post/Dhlxh2qjk9p",
-          "thumb": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/972541021_1222197060841327_5640532737783295840_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mzg3MjA2OTQ4OTU0NTA2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=8AeWVUHTXVIQ7kNvwGvOWUP&_nc_oc=AdpGnvF4q2EhYw4o3D9pdoo4xD9E3LgtV5gGs4gUu_AUyxWJM6GX65dx87xAR420XjqE0H-37OsnV3rjSaT7ZVBD&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=NwriygOFcj9FYJSbesI_SQ&_nc_ss=79389&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQbrN6Ya-YobOKsQrRlT0cdX7dR-MOYQXBTTZmj5eshxRg&oe=6B3DF676"
+          "thumb": "https://scontent-lga3-2.cdninstagram.com/v/t51.71878-15/972541021_1222197060841327_5640532737783295840_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mzg3MjA2OTQ4OTU0NTA2NQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=8AeWVUHTXVIQ7kNvwGvOWUP&_nc_oc=AdpGnvF4q2EhYw4o3D9pdoo4xD9E3LgtV5gGs4gUu_AUyxWJM6GX65dx87xAR420XjqE0H-37OsnV3rjSaT7ZVBD&_nc_zt=23&_nc_ht=scontent-lga3-2.cdninstagram.com&_nc_gid=uRaLBL0yjsDZHlDQ10BZvQ&_nc_ss=79389&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQYJrM-2PUgj2D8c9JAcdfKPguF4M9almar2L1-s-T8Gvg&oe=6B3DF676"
         },
         {
           "id": "DhjMpgMDs9K",
@@ -2075,7 +2075,7 @@
           "comments": null,
           "postedAt": null,
           "url": "https://www.threads.com/@almoventures/post/DhjMpgMDs9K",
-          "thumb": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/961575056_29940433138914882_4565361983593341780_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MzE0NjkxNzQzNzAzNDMxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=YanDBSyH1K8Q7kNvwFnmn9H&_nc_oc=AdqtyTBWry78ikpw15zopBeM_R9olDNALHDBOPlezzFJzx1NKkY0Q9fP_OZ9TcLaxPoUZmUeC6U2QQglK5NeTXz9&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=NwriygOFcj9FYJSbesI_SQ&_nc_ss=79389&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQZVQZBEO-83J4lvINhRPpXyRJt1eVu7amvceanhrFstyg&oe=6B3DF17F"
+          "thumb": "https://scontent-lga3-1.cdninstagram.com/v/t51.71878-15/961575056_29940433138914882_4565361983593341780_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=NDA2MzE0NjkxNzQzNzAzNDMxNA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=YanDBSyH1K8Q7kNvwFnmn9H&_nc_oc=AdqtyTBWry78ikpw15zopBeM_R9olDNALHDBOPlezzFJzx1NKkY0Q9fP_OZ9TcLaxPoUZmUeC6U2QQglK5NeTXz9&_nc_zt=23&_nc_ht=scontent-lga3-1.cdninstagram.com&_nc_gid=uRaLBL0yjsDZHlDQ10BZvQ&_nc_ss=79389&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQaGWh18I8px5yfZrxeXZ3Rf7D8EhDMfwPOYxzGR9sTC8g&oe=6B3DF17F"
         },
         {
           "id": "Dhh9C1dDpKF",
@@ -2085,10 +2085,10 @@
           "comments": null,
           "postedAt": null,
           "url": "https://www.threads.com/@almoventures/post/Dhh9C1dDpKF",
-          "thumb": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/986947210_2625483311268292_3867791073572755590_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjc5NjgxNDUzNjgzOTgxMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=figpZARWrTwQ7kNvwGp6yEu&_nc_oc=Ado8738q3pPo5tX-yh7wn7EuucZntAeKsPIe3XPW3YsxtfDlch8EDQkq2oMlG_2GWKqkh1Z5sVOBwK5BOw2kRYGa&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=NwriygOFcj9FYJSbesI_SQ&_nc_ss=79389&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQZApCM1xcLUAUoMaQiL5CVEVs9W6BpGFAKevUnfMSV-6A&oe=6B3E01FA"
+          "thumb": "https://scontent-lga3-3.cdninstagram.com/v/t51.71878-15/986947210_2625483311268292_3867791073572755590_n.jpg?stp=dst-jpg_e15_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ig_cache_key=NDA2Mjc5NjgxNDUzNjgzOTgxMw%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6IkZFRUQueHBpZHIuNjQwLnNkci52aWRlb19maXJzdF9mcmFtZV90aHVtYm5haWwuQzMuIUFiQ1F0N2tIWG9XIn0%3D&_nc_ohc=figpZARWrTwQ7kNvwGp6yEu&_nc_oc=Ado8738q3pPo5tX-yh7wn7EuucZntAeKsPIe3XPW3YsxtfDlch8EDQkq2oMlG_2GWKqkh1Z5sVOBwK5BOw2kRYGa&_nc_zt=23&_nc_ht=scontent-lga3-3.cdninstagram.com&_nc_gid=uRaLBL0yjsDZHlDQ10BZvQ&_nc_ss=79389&_nc_ct=FQQlAhUKLDwVCBUKJQQAAAA&oh=00_AQZr6D9JLysuN5WwbY0QioqpCb_Iz85MGXjRIKGWNpr0QA&oe=6B3E01FA"
         }
       ],
-      "avatar": "/avatars/threads-almoventures.jpg?v=1798841112619",
+      "avatar": "/avatars/threads-almoventures.jpg?v=1798845230516",
       "latest": {
         "id": "DhoXGD5jvvU",
         "title": "Granny Mei's Apple Cider Vinegar and Turmeric Cup 🧠🌿 Volume 2",
@@ -2097,15 +2097,15 @@
         "comments": null,
         "postedAt": null,
         "url": "https://www.threads.com/@almoventures/post/DhoXGD5jvvU",
-        "thumb": "/thumbs/threads-almoventures.jpg?v=1798841112669"
+        "thumb": "/thumbs/threads-almoventures.jpg?v=1798845230595"
       },
       "comments": [],
       "commentsNote": "no comments yet",
       "totalViews": null,
       "ok": true,
       "error": null,
-      "scrapedAt": "2027-01-01T22:05:10.189Z",
-      "lastSuccessAt": "2027-01-01T22:05:10.189Z"
+      "scrapedAt": "2027-01-01T23:13:47.316Z",
+      "lastSuccessAt": "2027-01-01T23:13:47.316Z"
     },
     "x-moventures999": {
       "platform": "x",
@@ -2182,7 +2182,7 @@
       "totalViews": 81,
       "ok": false,
       "error": "profile numbers not found",
-      "scrapedAt": "2027-01-01T22:05:12.715Z",
+      "scrapedAt": "2027-01-01T23:13:50.652Z",
       "lastSuccessAt": "2026-11-24T18:06:00.931Z"
     },
     "youtube-chubbypinkwhale": {
@@ -2276,7 +2276,7 @@
         {
           "id": "SpuNJoKBij4",
           "title": "Inside BigXthaPlug's Texas Empire - He Bought 150 Acres For His Whole Family!",
-          "views": 811000,
+          "views": 812000,
           "likes": null,
           "comments": null,
           "postedAt": null,
@@ -2286,7 +2286,7 @@
         {
           "id": "XUX2VwAzoZo",
           "title": "Inside Post Malone's Utah Life: Why He Left LA For Good",
-          "views": 132000,
+          "views": 133000,
           "likes": null,
           "comments": null,
           "postedAt": null,
@@ -2424,46 +2424,46 @@
           "thumb": "https://i.ytimg.com/vi/t4XD-Ox003I/hqdefault.jpg"
         }
       ],
-      "avatar": "/avatars/youtube-chubbypinkwhale.jpg?v=1798841129916",
+      "avatar": "/avatars/youtube-chubbypinkwhale.jpg?v=1798845253588",
       "latest": {
         "id": "BrBahBEpUG4",
         "title": "Inside Roman Reigns' $14M Tampa Empire... The Watch That Isn't His",
         "views": 3000,
-        "likes": 32,
+        "likes": 33,
         "comments": 0,
         "postedAt": "2026-12-29T10:52:39.000Z",
         "url": "https://www.youtube.com/watch?v=BrBahBEpUG4",
-        "thumb": "/thumbs/youtube-chubbypinkwhale.jpg?v=1798841130965"
+        "thumb": "/thumbs/youtube-chubbypinkwhale.jpg?v=1798845254554"
       },
       "comments": [
         {
           "author": "@TustinS",
           "text": "For a single man, this is an expensive flex.  This is the definition of \"Money Pit\", regardless of how much money you have.",
-          "time": "2026-12-24T22:05:32.036Z",
+          "time": "2026-12-24T23:14:15.537Z",
           "postUrl": "https://www.youtube.com/watch?v=-kilVEdTaw8",
           "postTitle": "Inside Rick Ross's 235-Acre Georgia Empire... Holyfield's Lost Mansion"
         },
         {
           "author": "@wooddawg4868",
           "text": "I do not care how rich a person is, nobody needs a house that dam big.",
-          "time": "2026-12-23T22:05:32.036Z",
+          "time": "2026-12-23T23:14:15.537Z",
           "postUrl": "https://www.youtube.com/watch?v=-kilVEdTaw8",
           "postTitle": "Inside Rick Ross's 235-Acre Georgia Empire... Holyfield's Lost Mansion"
         },
         {
           "author": "@tike334",
           "text": "This shows nothing inside the mansion.  Dont waste your time.",
-          "time": "2026-12-23T22:05:32.036Z",
+          "time": "2026-12-23T23:14:15.537Z",
           "postUrl": "https://www.youtube.com/watch?v=-kilVEdTaw8",
           "postTitle": "Inside Rick Ross's 235-Acre Georgia Empire... Holyfield's Lost Mansion"
         }
       ],
       "commentsNote": null,
-      "totalViews": 1224264,
+      "totalViews": 1226264,
       "ok": true,
       "error": null,
-      "scrapedAt": "2027-01-01T22:05:29.293Z",
-      "lastSuccessAt": "2027-01-01T22:05:29.293Z"
+      "scrapedAt": "2027-01-01T23:14:12.882Z",
+      "lastSuccessAt": "2027-01-01T23:14:12.882Z"
     },
     "youtube-blackpepperstory": {
       "platform": "youtube",
@@ -2473,7 +2473,7 @@
       "likes": null,
       "posts": 0,
       "videos": [],
-      "avatar": "/avatars/youtube-blackpepperstory.jpg?v=1798841132406",
+      "avatar": "/avatars/youtube-blackpepperstory.jpg?v=1798845257056",
       "latest": {
         "id": "6HOgrDA1sc0",
         "title": "3 Fast Food Horror Stories Animated",
@@ -2489,8 +2489,8 @@
       "totalViews": null,
       "ok": true,
       "error": null,
-      "scrapedAt": "2027-01-01T22:05:32.085Z",
-      "lastSuccessAt": "2027-01-01T22:05:32.085Z"
+      "scrapedAt": "2027-01-01T23:14:16.510Z",
+      "lastSuccessAt": "2027-01-01T23:14:16.510Z"
     },
     "youtube-lost1out": {
       "platform": "youtube",
@@ -2553,7 +2553,7 @@
         {
           "id": "morC5lndU_k",
           "title": "The Voices Behind Your Favorite Cartoons and Anime: 10 More Voice Actors We Lost in 2026",
-          "views": 61,
+          "views": 67,
           "likes": null,
           "comments": null,
           "postedAt": null,
@@ -2691,7 +2691,7 @@
           "thumb": "https://i.ytimg.com/vi/fnnlQ8lr20Y/hqdefault.jpg"
         }
       ],
-      "avatar": "/avatars/youtube-lost1out.jpg?v=1798841132953",
+      "avatar": "/avatars/youtube-lost1out.jpg?v=1798845257706",
       "latest": {
         "id": "_3NijpBdX0I",
         "title": "Who Died This Week: Clint Eastwood, Frankie Valli, Antti Niemi (Dec 19-26, 2026)",
@@ -2700,37 +2700,37 @@
         "comments": 0,
         "postedAt": "2026-12-28T18:51:41.000Z",
         "url": "https://www.youtube.com/watch?v=_3NijpBdX0I",
-        "thumb": "/thumbs/youtube-lost1out.jpg?v=1798841133603"
+        "thumb": "/thumbs/youtube-lost1out.jpg?v=1798845258490"
       },
       "comments": [
         {
           "author": "@BrianM.Galloway",
           "text": "FUCK THIS AI SHIT!",
-          "time": "2026-12-22T22:05:34.473Z",
-          "postUrl": "https://www.youtube.com/watch?v=Xy0gofEAq6Y",
-          "postTitle": "10 Wrestlers We Lost in 2026"
-        },
-        {
-          "author": "@donjulio4025",
-          "text": "Wrestling was and is nothing but a fake clown circus",
-          "time": "2026-12-20T22:05:34.473Z",
+          "time": "2026-12-22T23:14:19.349Z",
           "postUrl": "https://www.youtube.com/watch?v=Xy0gofEAq6Y",
           "postTitle": "10 Wrestlers We Lost in 2026"
         },
         {
           "author": "@TimboWhite-w7b",
           "text": "Bill Dundee",
-          "time": "2026-12-20T22:05:34.473Z",
+          "time": "2026-12-20T23:14:19.350Z",
+          "postUrl": "https://www.youtube.com/watch?v=Xy0gofEAq6Y",
+          "postTitle": "10 Wrestlers We Lost in 2026"
+        },
+        {
+          "author": "@donjulio4025",
+          "text": "Wrestling was and is nothing but a fake clown circus",
+          "time": "2026-12-20T23:14:19.349Z",
           "postUrl": "https://www.youtube.com/watch?v=Xy0gofEAq6Y",
           "postTitle": "10 Wrestlers We Lost in 2026"
         }
       ],
       "commentsNote": null,
-      "totalViews": 14586,
+      "totalViews": 14592,
       "ok": true,
       "error": null,
-      "scrapedAt": "2027-01-01T22:05:32.432Z",
-      "lastSuccessAt": "2027-01-01T22:05:32.432Z"
+      "scrapedAt": "2027-01-01T23:14:17.137Z",
+      "lastSuccessAt": "2027-01-01T23:14:17.137Z"
     }
   }
 }
