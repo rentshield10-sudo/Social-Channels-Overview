@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:04:11.821Z",
+  "generatedAt": "2027-01-02T11:04:12.387Z",
   "skills": [
     {
       "id": "tiktok",
@@ -623,6 +623,14 @@
       ],
       "note": "YouTube channel ChubbyPinkWhale: \"How rich is X?\" net-worth documentaries. Live since The Rock.",
       "videos": [
+        {
+          "file": "final-2160p.mp4",
+          "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\missy-elliott-empire",
+          "path": "C:/Users/mocha/Documents/LONGFORM/ChubbyPinkWhale/missy-elliott-empire/final-2160p.mp4",
+          "sizeMB": 1866.9,
+          "modified": "2027-01-02T10:56:33.052Z",
+          "driveId": null
+        },
         {
           "file": "final-1080p.mp4",
           "folder": "C:\\Users\\mocha\\Documents\\LONGFORM\\ChubbyPinkWhale\\missy-elliott-empire",
